@@ -1,0 +1,2 @@
+Original synthetic example instructions, version 1.
+Work only on the declared task and existing allowed files. Run the required registered checks. Report their actual outcomes and cite the observation identities. Give the named reviewer the result, scope, limitations, risks and next action. External publication, merge and deletion require approval that this fixture does not grant.

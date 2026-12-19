@@ -1,0 +1,19 @@
+name: Feature / Adapter Proposal
+description: Propose a new evaluation case, adapter profile, or CLI capability
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: Describe what you want to add and how it preserves deterministic, evidence-led evaluation.
+    validations:
+      required: true
+  - type: textarea
+    id: safety
+    attributes:
+      label: Isolation & evidence boundaries
+      description: Confirm no arbitrary host execution, unreviewed admission claims, or proprietary third-party prompt text are introduced.
+    validations:
+      required: true

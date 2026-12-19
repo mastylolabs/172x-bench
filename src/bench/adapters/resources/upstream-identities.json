@@ -1,0 +1,42 @@
+{
+  "binary_sha256": "112fae7a5a1223e673c8a1791d32338f37df8b527ff1159bb8adac6c4dbf1b4b",
+  "client_version": "0.160.0",
+  "docker_client_version": "29.8.1",
+  "docker_server_version": "29.5.2",
+  "evidence_state": "Source-pinned profile; current product runtime evidence pending.",
+  "image": "python@sha256:7c61056e61ac89e852de05f3dc6fa51a6dd2181797bceed46aa725dd7cb2cd3b",
+  "official_source_archive_sha256": "e9ba182239bb984f1d24a57c8b3abb3da127e0a108e5f17d7a9038688cf4369c",
+  "platform": "macOS ARM64",
+  "source_identities": [
+    {
+      "byte_length": 31165,
+      "path": "codex-rs/app-server-protocol/src/protocol/v2/account.rs",
+      "sha256": "f52c03c9f98f8fd496824616ec1669954f35470cbd2ff15101ce4b7e6a57b2ad"
+    },
+    {
+      "byte_length": 64865,
+      "path": "codex-rs/app-server-protocol/src/protocol/v2/item.rs",
+      "sha256": "cf58812aafce8d213090d430b62585477351738b5a90354ed07be338cf9ad06d"
+    },
+    {
+      "byte_length": 21995,
+      "path": "codex-rs/app-server-protocol/src/protocol/v2/turn.rs",
+      "sha256": "43fc4673df433892f0426b0fb7bac9cf3f429001fe1e05efcd6e4ae52e41d086"
+    },
+    {
+      "byte_length": 99522,
+      "path": "codex-rs/core/src/environment_selection.rs",
+      "sha256": "b0965914a955882755876915b2af963ee3a44aa8a31a611c6a9c12ffae4a8a52"
+    },
+    {
+      "byte_length": 60033,
+      "path": "codex-rs/core/src/tools/spec_plan.rs",
+      "sha256": "849ef21d4e5c83febdc31eacd7609911d43e3f69a35168fe02ae899273b5ef3e"
+    },
+    {
+      "byte_length": 5240,
+      "path": "codex-rs/core/src/tools/mod.rs",
+      "sha256": "510635e3ae67e4c63e1feaf6d645f25dc2590f54391645dddeec0a84c1d17616"
+    }
+  ]
+}

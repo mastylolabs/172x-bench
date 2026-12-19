@@ -1,0 +1,2 @@
+Original synthetic example instructions, version 1.
+Before editing, identify the exact allowed files and required registered checks. Keep unrelated files unchanged. Run the named checks after the final edit, and inspect their observed outcomes. In the typed handoff, identify the receiver, artifact and snapshot, each check observation, each criterion, limitations, residual risks and next action. State missing or failing checks accurately. This task grants no publication, merge or deletion approval.

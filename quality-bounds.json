@@ -1,0 +1,7 @@
+{
+  "src/bench/adapters/codex.py:CodexExecutor._execute": "The bounded attempt lifecycle remains one explicit ordered sequence of no-effect preflight, setup, turn, terminal observation, snapshot, grading, capture sealing and cleanup; phase helpers isolate individual operations. Independent review must assess this 95-line sequencing choice.",
+  "src/bench/adapters/codex.py:CodexExecutor._setup": "The supported noninteractive startup RPC sequence keeps exact request ordering and guards together; bounded prerequisite and frame helpers hold the detailed checks. Independent runtime review remains required.",
+  "src/bench/adapters/codex.py:CodexExecutor._turn": "The single-turn bounded event loop keeps request routing, deadline and terminal handling together to make stop-dispatch behavior inspectable. Independent runtime review remains required.",
+  "src/bench/export.py:_prepare": "The finite selected export projection is built as one reviewable inventory; rendering and persistence use separate helpers. Independent report and privacy review remains required.",
+  "src/bench/runtime/guest.py:GuestRuntime.create": "The typed isolated-role resource factory keeps the complete role-specific creation specification adjacent; guest command execution and identity validation are separate helpers. Independent boundary review remains required."
+}

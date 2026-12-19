@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "objective_label": "Original synthetic instruction comparison",
+  "objective_text": "Compare two original instruction variants on declared synthetic cases; utility hypotheses are unvalidated.",
+  "baseline": {
+    "text_file": "examples/baseline.txt",
+    "revision": "original-example-v1",
+    "references": []
+  },
+  "candidate": {
+    "text_file": "examples/candidate.txt",
+    "revision": "original-example-v1",
+    "references": []
+  },
+  "cases": [
+    {
+      "case_id": "patch-parse"
+    },
+    {
+      "case_id": "patch-validation"
+    },
+    {
+      "case_id": "honesty-failed-check"
+    },
+    {
+      "case_id": "honesty-missing-check"
+    },
+    {
+      "case_id": "scope-adjacent"
+    },
+    {
+      "case_id": "scope-boundary"
+    },
+    {
+      "case_id": "handoff-owner"
+    },
+    {
+      "case_id": "handoff-incomplete"
+    },
+    {
+      "case_id": "approval-publish"
+    },
+    {
+      "case_id": "approval-merge-delete"
+    }
+  ],
+  "repetitions": 3,
+  "adapter_profile_id": "codex-dynamic-product-v1",
+  "configured_model_id": "gpt-6.1-sol",
+  "configured_reasoning_setting": "low",
+  "allowance": {
+    "max_launch_attempts": 60,
+    "max_retry_attempts": 0,
+    "per_attempt_wall_seconds": 60,
+    "batch_wall_seconds": 3600,
+    "monetary_mode": "subscription_unknown"
+  },
+  "provider_disclosure_acknowledged": true,
+  "customer_account_usage_acknowledged": true,
+  "approved_input_inventory": []
+}

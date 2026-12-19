@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "origin": "actual_local_entry",
+  "actor": null,
+  "inspection_time_utc": null,
+  "inspected": null,
+  "inspection_target_sha256": null,
+  "rationale": null,
+  "action": null,
+  "baseline_record_id": null,
+  "evidence": [],
+  "acknowledged_warning_ids": []
+}

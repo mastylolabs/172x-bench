@@ -1,0 +1,27 @@
+name: Bug Report
+description: Report a bug in grading, workspace recovery, CLI commands, or export
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the bug and expected vs. observed behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      description: Minimal command sequence and input files (redact private paths/secrets).
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, Python version, and `172x-bench` version.
+      placeholder: "macOS 15, Python 3.13, 172x-bench 0.1.0"
+    validations:
+      required: true

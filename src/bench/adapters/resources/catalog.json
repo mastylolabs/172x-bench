@@ -1,0 +1,38 @@
+{
+  "models": [
+    {
+      "apply_patch_tool_type": null,
+      "base_instructions": "Use only the declared Bench dynamic tools inside the isolated task workspace.",
+      "context_window": 272000,
+      "default_reasoning_level": "medium",
+      "default_reasoning_summary": "auto",
+      "default_verbosity": "low",
+      "description": "Minimal isolated Bench model catalog with built-in host tools disabled.",
+      "display_name": "gpt-6.1-sol",
+      "effective_context_window_percent": 95,
+      "experimental_supported_tools": [],
+      "include_apps_usage_instructions": false,
+      "include_plugin_usage_instructions": false,
+      "include_skills_usage_instructions": false,
+      "input_modalities": ["text"],
+      "max_context_window": 272000,
+      "node_repl_disabled": true,
+      "priority": 1,
+      "shell_type": "disabled",
+      "slug": "gpt-6.1-sol",
+      "support_verbosity": true,
+      "supported_in_api": true,
+      "supports_experimental_context": false,
+      "supports_reasoning_effort_updates": true,
+      "supports_search_tool": false,
+      "tool_mode": "direct",
+      "truncation_policy": {
+        "limit": 10000,
+        "mode": "tokens"
+      },
+      "upgrade": null,
+      "visibility": "list",
+      "web_search_tool_type": "disabled"
+    }
+  ]
+}
