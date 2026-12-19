@@ -90,7 +90,8 @@ def _read_regular(path: Path) -> bytes:
     fd = os.open(path, os.O_RDONLY | os.O_NOFOLLOW | os.O_NONBLOCK)
     try:
         info = os.fstat(fd)
-        if not all((stat.S_ISREG(info.st_mode), info.st_nlink == 1, info.st_size <= 1048576)):
+        # Installed wheels on Linux (e.g. uv default hardlink mode) have st_nlink >= 2.
+        if not all((stat.S_ISREG(info.st_mode), info.st_size <= 1048576)):
             raise BenchError("ADMISSION_RECORD_INVALID")
         with os.fdopen(fd, "rb", closefd=False) as stream:
             data = stream.read(1048577)
